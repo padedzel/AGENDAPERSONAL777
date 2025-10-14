@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Oxygen", sans-serif;
+}
+body {
+  margin-top: 180px;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: "Segoe UI", sans-serif;
+  color: #212529;
+} /* ===== CABECERA ===== */
+.total {
+  display: flex;
+  flex-direction: column;
+}
+.cab {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+.cabecera {
+  background-color: rgba(0, 0, 0, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.logo {
+  display: flex;
+  align-items: center;
+}
+#libreta {
+  margin-left: 20px;
+  width: 80px;
+  height: auto;
+}
+.notes {
+  color: #fff;
+  margin-left: 25px;
+  font-size: 3.5rem;
+  font-family: "Abril Fatface", cursive;
+  text-shadow: 6px 6px 5px rgba(255, 244, 31, 0.9);
+}
+.subtd {
+  background-color: #000000;
+  padding: 5px 0;
+  margin-top: 100px;
+}
+.barra {
+  background-color: #000000;
+  padding: 10px;
+  border-radius: 5px;
+  width: 90%;
+  margin: 0 auto;
+  text-align: center;
+}
+.descrip h1 {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: bold;
+} /* ===== MAIN ===== */
+main {
+  background-image: linear-gradient(rgba(255, 255, 0, 0.5), rgba(0, 0, 0, 1.9)),
+    /* capa amarilla semitransparente */
+      url("../img/textura-de-papel-blanco.jpg"); /* tu imagen */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* opcional, para efecto parallax */
+  padding: 40px 0;
+}
+.card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+table {
+  background: #fff;
+  border-radius: 10px;
+}
+th,
+td {
+  vertical-align: middle;
+}
+input[type="text"],
+input[type="number"] {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #ccc;
+  outline: none;
+  text-align: center;
+  background: transparent;
+  transition: border-color 0.2s ease;
+}
+input[type="text"]:focus,
+input[type="number"]:focus {
+  border-color: #0d6efd;
+}
+footer {
+  margin-top: 110px;
+  width: 100%;
+  padding: 44px;
+  background-color: #000000;
+  text-align: center;
+}
+footer p {
+  font-size: 1rem;
+  color: #ffffff;
+  margin: 0;
+} /* Fin footer */ /* ===== RESPONSIVO ===== */
+@media (max-width: 768px) {
+  .notes {
+    font-size: 2.2rem;
+    text-align: center;
+  }
+  #libreta {
+    width: 60px;
+  }
+  .cabecera {
+    flex-direction: column;
+    align-items: center;
+    padding: 15px;
+  }
+  .card {
+    margin: 0 10px;
+  }
+}
